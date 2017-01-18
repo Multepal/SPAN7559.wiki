@@ -3,34 +3,46 @@
 * Hockey, Renear, and McGann, "What is text?"
 
 # Overview of the Planning Process
-* First Things
 
-    * The Iron Triangle of Time, Scope, Resources; Can't increase one without increasing at least one of the others
-    * What project management is for
-    * Framing
-        * What is the question?
-            * Charters and value propositions
-            * Who are the users?
-        * Expected outcomes, or, managing expectations
-        * Deliverables
-        * Assumptions
-        * Constraints
-        * Risks
-    * User Stories and Use Cases
-        * Review examples of variora, TRCs, DCEs, etc.
-        * Elicit and codify stories (need a scribe)
-    * Requirements
-        * Clear and atomic requirements
-        * Priority level (MSCW)
-    * Milestones
-    * Division of Labor
-        * Project manager
-        * Contributor
-        * Editor
-        * Scribe
-    * Communication plan
-    * Change management plan
-* Planning
+## First Things
+* The Iron Triangle of Time, Scope, Resources; Can't increase one without increasing at least one of the others
+* What project management is for
+
+## Basic Steps
+1. **Frame and Scope the Project**
+    * What is the question?
+    * Charters and value propositions
+    * Who are the users?
+    * Expected outcomes, or, managing expectations
+    * Deliverables
+    * Assumptions
+    * Constraints
+    * Risks
+2. **Generate User Stories and Use Cases**
+    * Review examples of variora, TRCs, DCEs, etc.
+    * Elicit and codify stories (need a scribe)
+3. **Define Requirements**
+    * Clear and atomic requirements
+    * Priority level (MSCW)
+4. **Milestones**
+    * Select, encode, and combine texts
+    * Annotate and extract entities 
+    * Review and modify ontology
+    * Create visualizations and other downstream products
+    * Integrate components into final product
+5. **Roles**
+    * Project manager
+    * Contributor
+    * Editor
+    * Scribe
+* **Communication plan**
+    * Choose a commmunicaiton platform
+    * Agree on frequency and response times
+* **Change management plan**
+    * Agree on how changes to scope and process will be handled
+
+# Planning
+
 * Frame the project
     * Review examples of Thematic Research Collections, Digital Critical Editions, and Visualizations
     * Take note of interesting things
